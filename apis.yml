@@ -1,3 +1,4 @@
+aid: amazon-systems-manager
 name: Amazon Systems Manager
 description: AWS Systems Manager is an operational management service that provides a unified interface for managing AWS resources and on-premises
   infrastructure. It enables automation of operational tasks, configuration management, patch management, parameter storage, and run command execution
@@ -27,7 +28,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 url: https://aws.amazon.com/systems-manager/
